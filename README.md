@@ -33,3 +33,19 @@ Accounting for the end-user’s experience during structural design is critical;
 My overall approach relied on separating concerns and enforcing high modularity throughout the application. Breaking down massive problems into isolated components makes large applications simpler to reason about. 
 
 In future projects, I will continue using industry-standard UML class structuring and sequence charting during the initial planning phase. I also intend to integrate rapid proof-of-concept prototyping alongside the formal document to test complex architectural constraints early on.
+
+
+CS 250: Software Development Lifecycle
+
+
+How do I interpret user needs and implement them into a program? How does creating "user stories" help with this?
+
+Interpreting user needs starts with listening closely to what travelers or clients are actually trying to accomplish rather than jumping straight into technical features. On the SNHU Travel project, turning stakeholder feedback into user stories using the "As a [user], I want [goal], so that [benefit]" structure kept the focus on real user value. Writing clear acceptance criteria alongside each story gave me concrete pass and fail checkpoints, which made it much easier to map out test cases and build clean, targeted code that matched what users needed.
+
+How do I approach developing programs? What Agile processes do I hope to incorporate into my future development work?
+
+I approach program development iteratively—breaking larger goals into small, testable pieces, keeping screen layouts separate from underlying logic, and testing small changes one step at a time instead of trying to build everything at once. In my future development work, I plan to incorporate prioritized Product Backlogs, short sprint cycles, and early quality assurance testing. Keeping an adaptable backlog and running regular reviews makes it much easier to adjust when requirements change mid-project without throwing away working code.
+
+What does it mean to be a good team member in software development?
+
+Being a good team member in software development means communicating clearly, staying transparent about progress or roadblocks, and respecting what each role brings to the project. Whether asking targeted clarifying questions early so no one wastes time guessing requirements, keeping daily stand-ups focused, or documenting code updates clearly for the next person, strong collaboration helps the entire team catch issues early and deliver better software together.
